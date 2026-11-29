@@ -1,9 +1,21 @@
 ---
 author: "Marsja Mudde"
 title: Fragmenten
-description: "Luister naar muziekfragmenten van Marsja Mudde op Soundcloud."
+description: "Bekijk en beluister muziekfragmenten van Marsja Mudde op YouTube en Soundcloud."
 ---
-Misschien bent u nieuwsgierig geworden naar de klank van Marsja Mudde? Op Soundcloud vindt u enkele fragmenten, waarnaar ik hier verwijs. Klik bij het stuk dat u wilt luisteren op het play-icoontje, dat er uitziet als op dit plaatje:
+Misschien bent u nieuwsgierig geworden naar de klank van Marsja Mudde? Hieronder ziet en hoort u haar in <em>O quam mirabilis est</em> van Hildegard von Bingen:
+
+<div style="clear: both; padding-top: 1.5rem; margin-bottom: 1.5rem;">
+<div style="position:relative; aspect-ratio:16/9; width:100%;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Gd2Y7PQ3O-U"
+          title="Hildegard von Bingen – O quam mirabilis est | Marsja Mudde"
+          style="position:absolute; inset:0; width:100%; height:100%; border:0;"
+          allow="encrypted-media; picture-in-picture; web-share"
+          allowfullscreen loading="lazy"></iframe>
+</div>
+</div>
+
+Daarnaast vindt u op Soundcloud enkele fragmenten, waarnaar ik hier verwijs. Klik bij het stuk dat u wilt luisteren op het play-icoontje, dat er uitziet als op dit plaatje:
 
 <img src="../fragmenten/images/soundcloud.jpeg" style="width: 5rem; margin:rem" loading="lazy">
 
