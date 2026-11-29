@@ -23,7 +23,7 @@ description: Online interactive sessions on the music of Hildegard von Bingen vi
 In collaboration with the [International Chant Academy](https://www.chantacademy.com/hildegard-study-days) in the USA, Marsja teaches online interactive sessions on the music of Hildegard von Bingen.
 
 #### Next series
-The autumn series from 14 October to 18 November 2026 has finished. A next series will be announced on this page. Subscribe to the [newsletter](/en/newsletter) to be the first to hear about it.
+The autumn series from 14 October to 18 November 2026 has finished. There is demand for a new series, but none has been scheduled yet. If you are interested, let Marsja know through the [contact form](/en/contact/). If a new series is planned, it will be announced on this page and in the [newsletter](/en/newsletter).
 
 #### The format
 We work intensively with three of Hildegard's chants, each one more challenging than the previous, and approach each chant from two complementary directions. Every chant is studied twice: first in an A-session, then in a B-session. The skills acquired in one pair of sessions become the foundation for the next. You can follow one track, one complete chant (A+B), or the complete series.

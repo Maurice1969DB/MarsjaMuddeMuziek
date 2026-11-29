@@ -615,6 +615,24 @@ main.content > div.post h3:first-child {
   overflow: visible;
 }
 
+/* Intro card first on the homepage: keep room for the decorative M,
+   which ".posts article:first-child" would otherwise squeeze against the header */
+.home-posts .post:first-child:has(.capital-m) {
+  margin-top: 1.5rem !important;
+  padding-top: 3rem !important;
+  padding-bottom: 1.25rem;
+}
+
+/* Lower the decorative M a little within the homepage intro card */
+.content .home-posts .capital-m h3:first-child::first-letter {
+  margin-top: -1.25rem;
+}
+
+/* Consistent, modest gap between homepage cards */
+.home-posts .post + .post {
+  margin-top: 1.5rem;
+}
+
 .readmore a {
   display: inline-block;
   color: var(--color-primary) !important;
