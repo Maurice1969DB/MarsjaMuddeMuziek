@@ -27,7 +27,7 @@ Op aanvraag, boekbaar vanaf 2 personen.
 
 #### Online workshops:
 Deze studiedagen zijn live via Zoom en volgen een ander format dan de bijeenkomsten in Engelen: kortere sessies, Engelstalig, met een klein aantal actieve deelnemers en daarnaast plaatsen voor toehoorders.
-- Hildegard Studiedagen Online via de International Chant Academy: najaarsreeks van 14 oktober tot en met 18 november 2026, in Track A (van handschrift naar stem) en Track B (interpretatie). Losse sessies of de hele reeks.
+- Hildegard Studiedagen Online via de International Chant Academy: reeksen in Track A (van handschrift naar stem) en Track B (interpretatie). De najaarsreeks 2026 is afgerond; een volgende reeks wordt aangekondigd.
 
 #### Workshops voor bedrijven, koren, verenigingen, etcetera:
 Informeert u vrijblijvend naar de prijzen en voorwaarden van onderstaande workshop of een workshop op maat.

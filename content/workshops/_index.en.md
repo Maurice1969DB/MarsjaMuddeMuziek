@@ -27,7 +27,7 @@ In these workshops participants are expected to have enough experience to take o
 
 #### Online workshops:
 These study days are live via Zoom and follow a different format from the meetings in Engelen: shorter sessions, in English, with a small number of active participants alongside seats for auditors.
-- Hildegard Study Days Online via the International Chant Academy: autumn series from 14 October to 18 November 2026, in Track A (from manuscript to voice) and Track B (interpretation). Single sessions or the complete series.
+- Hildegard Study Days Online via the International Chant Academy: series in Track A (from manuscript to voice) and Track B (interpretation). The autumn 2026 series has finished; a next series will be announced.
 
 #### Workshops for companies, choirs, associations, etcetera:
 Feel free to enquire about the prices and conditions of the workshop below or of a tailor-made workshop.
