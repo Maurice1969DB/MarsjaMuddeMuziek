@@ -10,7 +10,7 @@ description: "Workshop Een Middeleeuwse Kerst: middeleeuwse kerstliederen uit de
 ### Een Middeleeuwse Kerst: 
 Middeleeuwse Kerstliederen uit de Nederlanden
 
-<img src="../images/Bazuinen.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
+<img alt="Illustratie bij de workshop Een Middeleeuwse Kerst" src="../images/Bazuinen.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
 
 #### Doelgroep:
 Liefhebbers van ieder niveau

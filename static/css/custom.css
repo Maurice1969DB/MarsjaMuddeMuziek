@@ -218,7 +218,7 @@ h1 {
         margin-top: 0.5rem;
     }
 
-    .label h2 {
+    .label h1, .label h2 {
         font-size: 1.1em;
     }
 
@@ -300,7 +300,7 @@ h1 {
 }
 
 
-.label h2 {
+.label h1, .label h2 {
     color: white;
     font-family: Copperplate, serif;
     font-weight: lighter;

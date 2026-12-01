@@ -15,7 +15,7 @@ Anime Beatitudinis Cantando is a professional vocal women's ensemble that breath
 
 The sound and interpretation of the music by Anime Beatitudinis Cantando is characterized by the fluent following of the original notation, attention to the dialect and accent, attention to the modal harmony and acoustic effects and therefore responding to what the music wants from the singers (and not the other way around). This results in a lively performance with surprising harmony, which comes into its own in the space where the performance takes place.
 
-<img src="/ensembles/images/Anime.jpeg" style="width: 13rem; float: left; margin:1rem" loading="lazy">
+<img alt="Ensemble Anime Beatitudinis Cantando" src="/ensembles/images/Anime.jpeg" style="width: 13rem; float: left; margin:1rem" loading="lazy">
 
 The name Anime Beatitudinis Cantando is Latin for "singing in the soul of bliss". This expresses the intention that music of the Middle Ages and Early Renaissance often seems to implicit: connection of the soul with the other and with the spiritual level. But also the feeling that singing can bring to the female singers. After all, the happy soul sings and the singing soul is happy!
 

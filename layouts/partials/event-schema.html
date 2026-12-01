@@ -17,6 +17,11 @@
 {{- $offerURL := $pageURL }}
 {{- with .Params.online_url }}{{ $offerURL = . }}{{ end }}
 {{- with .Params.offer_url }}{{ $offerURL = . }}{{ end }}
+{{- with .Params.tickets }}{{ $offerURL = . }}{{ end }}
+{{/* Afbeelding: `images` van het evenement (of via cascade van de sectie),
+     anders de standaardafbeelding */}}
+{{- $image := `images/default.jpeg` | absURL }}
+{{- with .Params.images }}{{ $image = index . 0 | absURL | replaceRE " " "%20" }}{{ end }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,15 +79,17 @@
     "name": "{{ with .Params.ensemble }}{{ . }}{{ else }}Marsja Mudde{{ end }}"
   },
   "eventStatus": "https://schema.org/EventScheduled",
-  {{- with .Params.price }}
+  {{- if or .Params.price .Params.tickets }}
   "offers": {
     "@type": "Offer",
+    {{- with .Params.price }}
     "price": "{{ . }}",
     "priceCurrency": "{{ $.Params.priceCurrency | default "EUR" }}",
+    {{- end }}
     "availability": "https://schema.org/InStock",
     "url": "{{ $offerURL }}"
   },
   {{- end }}
-  "image": "{{ `images/default.jpeg` | absURL }}"
+  "image": "{{ $image }}"
 }
 </script>

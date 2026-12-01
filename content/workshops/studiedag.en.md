@@ -13,7 +13,7 @@ aliases:
 ### Monthly Study-day Hildegard von Bingen: 
 Singing compositions by Hildegard von Bingen, together with other women.
 
-<img src="/workshops/images/KerkjeEngelen.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
+<img alt="The little church in Engelen" src="/workshops/images/KerkjeEngelen.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
 
 #### Two kinds of meetings:
 This coming season we alternate between two formats:

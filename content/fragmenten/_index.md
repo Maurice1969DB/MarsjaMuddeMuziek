@@ -17,7 +17,7 @@ Misschien bent u nieuwsgierig geworden naar de klank van Marsja Mudde? Hieronder
 
 Daarnaast vindt u op Soundcloud enkele fragmenten, waarnaar ik hier verwijs. Klik bij het stuk dat u wilt luisteren op het play-icoontje, dat er uitziet als op dit plaatje:
 
-<img src="../fragmenten/images/soundcloud.jpeg" style="width: 5rem; margin:rem" loading="lazy">
+<img alt="Het afspeelicoon van SoundCloud" src="../fragmenten/images/soundcloud.jpeg" style="width: 5rem; margin:rem" loading="lazy">
 
 Veel luisterplezier!
 

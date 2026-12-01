@@ -10,7 +10,7 @@ description: "Workshop On the way to Santiago: singing medieval pilgrim songs fr
 ### On the way to Santiago da Compostella:
 Medieval Pilgrim Songs from mainly Spanish Music Manuscripts
 
-<img src="/workshops/images/Congaudeant.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
+<img alt="Medieval manuscript with the song Congaudeant" src="/workshops/images/Congaudeant.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
 
 #### Target audience:
 Advanced amateurs and (pre-)professionals

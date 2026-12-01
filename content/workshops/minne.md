@@ -11,7 +11,7 @@ date: 2025-01-01
 
 Middeleeuwse Gezongen Liefdespoëzie uit Nederland en Duitsland
 
-<img src="../images/ManesseCodex.jpg" style="width: 9rem; float: right; margin:1rem" loading="lazy">
+<img alt="Miniatuur uit de Codex Manesse: een minnezanger te paard voor een toren" src="../images/ManesseCodex.jpg" style="width: 9rem; float: right; margin:1rem" loading="lazy">
 
 #### Doelgroep:
 Liefhebbers van ieder niveau; individuen en duo's

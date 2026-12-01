@@ -10,7 +10,7 @@ date: 2025-01-01
 ### Die Minne mint ende singt:
 Medieval Sung Love Poetry from the Netherlands and Germany
 
-<img src="/workshops/images/ManesseCodex.jpg" style="width: 9rem; float: right; margin:1rem" loading="lazy">
+<img alt="Miniature from the Codex Manesse: a minnesinger on horseback before a tower" src="/workshops/images/ManesseCodex.jpg" style="width: 9rem; float: right; margin:1rem" loading="lazy">
 
 #### Target audience:
 Enthusiasts of every level; individuals and duos

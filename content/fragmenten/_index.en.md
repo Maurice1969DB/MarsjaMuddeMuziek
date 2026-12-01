@@ -17,7 +17,7 @@ Maybe you have become curious about the sound of Marsja Mudde? Below you can see
 
 In addition, on Soundcloud you can find some fragments, to which is referred here. Of the piece you want to listen to, click on the play-icon you find there, looking like this:
 
-<img src="../../fragmenten/images/soundcloud.jpeg" style="width: 5rem; margin:rem" loading="lazy">
+<img alt="The SoundCloud play icon" src="../../fragmenten/images/soundcloud.jpeg" style="width: 5rem; margin:rem" loading="lazy">
 
 Have fun listening!
 

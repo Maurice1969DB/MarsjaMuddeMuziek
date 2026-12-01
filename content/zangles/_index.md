@@ -2,6 +2,7 @@
 author: "Marsja Mudde"
 title: Zangles Praktijk
 seoTitle: "Klassieke zangles in Den Bosch"
+heading: "Klassieke zangles in Den Bosch"
 description: "Klassieke zangles in Den Bosch ('s-Hertogenbosch): stemvorming voor koorzangers, gregoriaans leren zingen en oude muziek. Individueel of in een groep, voor beginners en gevorderden."
 keywords: ["zangles Den Bosch", "klassieke zangles", "zangles 's-Hertogenbosch", "stemvorming koorzangers", "gregoriaans leren zingen", "zangdocent Den Bosch", "oude muziek zingen", "Hildegard von Bingen"]
 images: ["/about/images/MarsjaBigSmile.jpeg"]
@@ -25,7 +26,7 @@ Dan beginnen we met de zangtechniek. Mijn aandachtsgebied ligt momenteel om in h
 Tegen het einde van de les wordt de zojuist behandelde techniek in een repertoirestuk toegepast."
 
 #### Klassieke zangles, stemvorming en gregoriaans in Den Bosch
-Mijn zangpraktijk in Den Bosch is gericht op klassieke zang, met als specialisme oude muziek: van gregoriaans en Hildegard von Bingen tot renaissancepolyfonie. Zing je in een koor of ensemble, dan werken we aan stemvorming, klinkers, resonantie en samenklank, zodat je stem ook in een groep vrij en gezond blijft klinken. Wil je gregoriaans leren zingen, dan leer je ook de oude notatie (neumen) lezen en de tekst laten leiden.
+Mijn zangpraktijk in Den Bosch is gericht op klassieke zang, met als specialisme oude muziek: van gregoriaans en Hildegard von Bingen tot renaissancepolyfonie. Ook koorzangers zijn van harte welkom: zing je in een koor of ensemble, dan werken we aan stemvorming, klinkers, resonantie en samenklank, zodat je stem ook in een groep vrij en gezond blijft klinken. Wil je gregoriaans leren zingen, dan leer je ook de oude notatie (neumen) lezen en de tekst laten leiden.
 
 #### Voor wie?
 - individueel of in een groep(je)

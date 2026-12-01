@@ -10,7 +10,7 @@ description: "Workshop on Francis and his Canticle of the Sun: singing songs fro
 ### Francis and his Cantico del Sole: 
 Songs about Saint Francis and his exacly 800 year old Cantico del Sole from Italian manuscripts from the medieval and renaissance periods
 
-<img src="/workshops/images/Altissimu.jpg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
+<img alt="Manuscript of the Canticle of the Sun by Francis of Assisi" src="/workshops/images/Altissimu.jpg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
 
 #### Target audience:
 Singing amateurs of every level

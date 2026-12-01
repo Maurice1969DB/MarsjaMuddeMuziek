@@ -43,14 +43,14 @@
   <section class="site-cta__newsletter">
     <h2 class="site-cta__title">{{ if $nl }}Nieuwsbrief{{ else }}Newsletter{{ end }}</h2>
     <p>{{ if $nl }}Concertdata, nieuwe workshops en studiedagen, achtergronden over oude muziek en luistertips, rechtstreeks in je mailbox.{{ else }}Concert dates, new workshops and study days, background on early music and listening tips, straight to your inbox.{{ end }}</p>
-    <a class="cta-button" href="{{ "newsletter/" | relLangURL }}">{{ if $nl }}Aanmelden voor de nieuwsbrief{{ else }}Subscribe to the newsletter{{ end }}</a>
+    <a class="cta-button" href="{{ "newsletter/" | relLangURL }}{{ if $nl }}#aanmelden{{ else }}#subscribe{{ end }}">{{ if $nl }}Aanmelden voor de nieuwsbrief{{ else }}Subscribe to the newsletter{{ end }}</a>
   </section>
   {{- end }}
 
   {{- with .Site.Params.socialIcons }}
   <p class="site-cta__social">
     {{- range . }}
-    <a href="{{ .url }}" rel="me noopener" target="_blank" aria-label="{{ .title }}" title="{{ .title }}"><i class="fab {{ .icon }}" aria-hidden="true"></i></a>
+    <a href="{{ .url }}" rel="me noopener" target="_blank" aria-label="{{ .title }}" title="{{ .title }}"><i class="fab {{ .icon }}" aria-hidden="true"></i><span class="sr-only">{{ .title }}</span></a>
     {{- end }}
   </p>
   {{- end }}

@@ -2,6 +2,7 @@
 author: "Marsja Mudde"
 title: Teaching Practice
 seoTitle: "Classical singing lessons in Den Bosch"
+heading: "Classical singing lessons in Den Bosch"
 description: "Classical singing lessons in Den Bosch ('s-Hertogenbosch), the Netherlands: voice training for choir singers, learning Gregorian chant and early music. Individual or group lessons, in person or online."
 keywords: ["singing lessons Den Bosch", "classical singing lessons", "voice training choir singers", "learn Gregorian chant", "early music singing teacher", "Hildegard von Bingen"]
 images: ["/about/images/MarsjaBigSmile.jpeg"]
@@ -25,7 +26,7 @@ Then singing techniques are being taught. My focus right now is on how to relax 
 Towards the end of the lesson, the techniques that were taught before are applied in a piece of repertoire."
 
 #### Classical singing, voice training and Gregorian chant in Den Bosch
-My teaching practice in Den Bosch focuses on classical singing, specialising in early music: from Gregorian chant and Hildegard von Bingen to renaissance polyphony. If you sing in a choir or ensemble, we work on voice training, vowels, resonance and blend, so that your voice stays free and healthy within a group. If you want to learn to sing Gregorian chant, you will also learn to read the old notation (neumes) and let the text lead.
+My teaching practice in Den Bosch focuses on classical singing, specialising in early music: from Gregorian chant and Hildegard von Bingen to renaissance polyphony. Choir singers are very welcome too: if you sing in a choir or ensemble, we work on voice training, vowels, resonance and blend, so that your voice stays free and healthy within a group. If you want to learn to sing Gregorian chant, you will also learn to read the old notation (neumes) and let the text lead.
 
 #### For who?
 - individual or in a (small) group

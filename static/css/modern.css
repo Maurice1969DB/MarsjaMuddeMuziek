@@ -353,7 +353,7 @@ div.post,
   box-shadow: var(--shadow-md);
 }
 
-.label h2 {
+.label h1, .label h2 {
   /* Keep original Copperplate font for medieval feel */
 }
 
@@ -1000,7 +1000,7 @@ a.event-card:hover .event-card__arrow {
   }
 
   /* Larger title on mobile */
-  .label h2 {
+  .label h1, .label h2 {
     font-size: 1.4em !important;
   }
 
@@ -1408,4 +1408,42 @@ a.site-cta__tickets {
   float: none !important;
   line-height: inherit !important;
   margin: 0 !important;
+}
+
+.content p.site-legal {
+  clear: both;
+  margin: 1.5rem 0 0;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  text-align: center;
+}
+
+.content p.site-legal::first-letter {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  color: inherit !important;
+  background: none !important;
+  float: none !important;
+  line-height: inherit !important;
+  margin: 0 !important;
+}
+
+/* Alleen voor schermlezers en zoekmachines; visueel verborgen */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Het paginalabel is op gewone pagina's de h1 (layouts/partials/label.html);
+   houd het gelijk aan de oude h2-weergave */
+.label h1 {
+  line-height: 1.25;
+  letter-spacing: normal;
 }

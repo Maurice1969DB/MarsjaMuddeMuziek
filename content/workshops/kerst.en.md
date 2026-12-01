@@ -10,7 +10,7 @@ description: "Workshop A Medieval Christmas: singing medieval Christmas songs fr
 ### A Medieval Christmas:
 Medieval Christmas carols from the Netherlands
 
-<img src="/workshops/images/Bazuinen.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
+<img alt="Illustration for the workshop A Medieval Christmas" src="/workshops/images/Bazuinen.jpeg" style="width: 13rem; float: right; margin:1rem" loading="lazy">
 
 #### Target audience:
 Enthusiasts of all levels
