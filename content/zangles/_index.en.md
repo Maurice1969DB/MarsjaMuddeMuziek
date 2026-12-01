@@ -35,7 +35,7 @@ My teaching practice in Den Bosch focuses on classical singing, specialising in 
 - people with fysical or mental problems are also welcome: we will find a way around it
 
 #### Where?
-- singing lessons preferrably at my home; elsewhere or online only on demand (with extra costs)
+- singing lessons preferably at my home in Den Bosch; online or elsewhere in the Netherlands on request (at extra cost)
 - courses and workshops when possible on a location with nice acoustics
 
 #### When?
@@ -76,7 +76,7 @@ My teaching practice in Den Bosch focuses on classical singing, specialising in 
     <select id="kl-plaats" name="location">
       <option>At Marsja's in Den Bosch</option>
       <option>Online</option>
-      <option>At my home or elsewhere (surcharge)</option>
+      <option>At my home or elsewhere in the Netherlands (surcharge)</option>
     </select>
   </div>
   <div class="form-group">

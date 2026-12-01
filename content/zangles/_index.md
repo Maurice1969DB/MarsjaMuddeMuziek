@@ -35,7 +35,7 @@ Mijn zangpraktijk in Den Bosch is gericht op klassieke zang, met als specialisme
 - ook mensen met lichamelijke of geestelijke klachten zijn van harte welkom
 
 #### Waar?
-- zanglessen vinden plaats bij mij aan huis of op verzoek ergens anders of online (tegen meerprijs)
+- zanglessen vinden plaats bij mij aan huis in Den Bosch; op verzoek ook online of elders in Nederland (tegen meerprijs)
 - cursussen en workshops vinden zo mogelijk plaats op een locatie met een mooie akoestiek
 
 #### Wanneer?
@@ -76,7 +76,7 @@ Mijn zangpraktijk in Den Bosch is gericht op klassieke zang, met als specialisme
     <select id="kl-plaats" name="plaats">
       <option>Bij Marsja in Den Bosch</option>
       <option>Online</option>
-      <option>Bij mij thuis of elders (tegen meerprijs)</option>
+      <option>Bij mij thuis of elders in Nederland (tegen meerprijs)</option>
     </select>
   </div>
   <div class="form-group">
