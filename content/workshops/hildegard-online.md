@@ -28,32 +28,10 @@ De najaarsreeks van 14 oktober tot en met 18 november 2026 is afgerond. Er is vr
 #### Zet je op de wachtlijst {#wachtlijst}
 Laat je gegevens achter, dan hoor je als eerste wanneer er een nieuwe online reeks komt. Zo ziet Marsja ook hoeveel belangstelling er is en voor welke track.
 
-<form class="contact-form" action="https://formspree.io/f/mgooarzj" method="POST">
-  <input type="hidden" name="_subject" value="Wachtlijst nieuwe online Hildegard-reeks">
-  <div class="form-group">
-    <label for="wl-naam">Naam *</label>
-    <input type="text" id="wl-naam" name="naam" autocomplete="name" required aria-required="true" aria-describedby="wl-naam-error">
-    <span class="error-message" id="wl-naam-error" role="alert"></span>
-  </div>
-  <div class="form-group">
-    <label for="wl-email">E-mailadres *</label>
-    <input type="email" id="wl-email" name="email" autocomplete="email" required aria-required="true" aria-describedby="wl-email-error">
-    <span class="error-message" id="wl-email-error" role="alert"></span>
-  </div>
-  <div class="form-group">
-    <label for="wl-track">Belangstelling voor</label>
-    <select id="wl-track" name="track">
-      <option>Weet ik nog niet</option>
-      <option>Track A – notatie</option>
-      <option>Track B – interpretatie</option>
-      <option>Beide tracks</option>
-    </select>
-  </div>
-  <div class="form-group">
-    <label class="checkbox-label"><input type="checkbox" name="nieuwsbrief" value="ja, graag aanmelden"> Meld me ook aan voor de nieuwsbrief</label>
-  </div>
-  <button type="submit" class="form-submit">Zet me op de wachtlijst</button>
-</form>
+<script async src="https://embed.email-provider.eu/e/uktpvji9jd-hnm4oqplem.js"></script>
+
+De wachtlijst staat los van de nieuwsbrief. Wil je die ook ontvangen, [meld je dan hier aan](/newsletter/#aanmelden).
+
 
 #### De opzet
 We werken intensief aan drie gezangen van Hildegard, elk gezang een stap uitdagender dan het vorige, en benaderen elk gezang vanuit twee elkaar aanvullende richtingen. Elk gezang wordt twee keer bestudeerd: eerst in een A-sessie, daarna in een B-sessie. De vaardigheden uit het ene paar sessies vormen de basis voor het volgende. Je kunt één track volgen, één gezang volledig (A+B), of de hele reeks.

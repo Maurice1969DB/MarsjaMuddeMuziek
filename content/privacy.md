@@ -10,10 +10,10 @@ Marsja Mudde Muziek gaat zorgvuldig om met je persoonsgegevens. Op deze pagina l
 Marsja Mudde Muziek, Buitenpepersdreef 311, 5231 HE 's-Hertogenbosch. E-mail: [info@marsjamudde.nl](mailto:info@marsjamudde.nl).
 
 #### Formulieren
-Als je een formulier invult (aanmelding voor een studiedag, een kennismakingsles of de wachtlijst), ontvangt Marsja de gegevens die je invult: je naam, e-mailadres en eventueel je telefoonnummer en je bericht. Die gebruikt ze alleen om je aanmelding of vraag af te handelen. De formulieren worden verstuurd via de dienst Formspree, die de berichten doorstuurt naar Marsja en daarbij optreedt als verwerker.
+Als je een formulier invult (aanmelding voor een studiedag of een kennismakingsles), ontvangt Marsja de gegevens die je invult: je naam, e-mailadres en eventueel je telefoonnummer en je bericht. Die gebruikt ze alleen om je aanmelding of vraag af te handelen. De formulieren worden verstuurd via de dienst Formspree, die de berichten doorstuurt naar Marsja en daarbij optreedt als verwerker.
 
-#### Nieuwsbrief
-Voor de nieuwsbrief gebruikt Marsja Mudde Muziek Laposta, een Nederlandse dienst die als verwerker optreedt. Bij aanmelding worden je e-mailadres en, als je die invult, je voor- en achternaam opgeslagen. Je krijgt alleen de nieuwsbrief en berichten over activiteiten van Marsja Mudde Muziek. Afmelden kan altijd via de link onderaan elke nieuwsbrief; je gegevens worden dan niet meer gebruikt.
+#### Nieuwsbrief en wachtlijst
+Voor de nieuwsbrief en de wachtlijst voor de online Hildegard-reeks gebruikt Marsja Mudde Muziek Laposta, een Nederlandse dienst die als verwerker optreedt. Bij aanmelding worden je e-mailadres en, als je die invult, je voor- en achternaam (en bij de wachtlijst je belangstelling voor een track) opgeslagen. Je krijgt alleen de nieuwsbrief en berichten over activiteiten van Marsja Mudde Muziek; via de wachtlijst alleen berichten over een nieuwe online reeks. Het aanmeldformulier van Laposta onthoudt in je browser dat je het al hebt ingevuld, zodat het niet steeds opnieuw verschijnt. Afmelden kan altijd via de link onderaan elke nieuwsbrief; je gegevens worden dan niet meer gebruikt.
 
 #### Bezoekersstatistieken
 Om te zien hoe vaak pagina's worden bekeken, gebruikt deze website GoatCounter. GoatCounter plaatst geen cookies en slaat geen gegevens op waarmee je als persoon herkenbaar bent.
@@ -24,7 +24,7 @@ Om te zien hoe vaak pagina's worden bekeken, gebruikt deze website GoatCounter. 
 - Lettertypen en pictogrammen worden geladen van Google Fonts en cdnjs (Cloudflare). Daarbij ziet die dienst je IP-adres, zoals bij elke website die je bezoekt.
 
 #### Cookies
-De website zelf plaatst geen cookies. Alleen de hierboven genoemde ingesloten diensten van YouTube en SoundCloud kunnen dat doen.
+De website zelf plaatst geen cookies. Alleen de hierboven genoemde ingesloten diensten van YouTube en SoundCloud kunnen dat doen, en het formulier van Laposta onthoudt in je browser of je het al hebt ingevuld.
 
 #### Bewaartermijn
 Gegevens uit formulieren worden niet langer bewaard dan nodig is voor het afhandelen van je aanmelding of vraag en voor de administratie die de wet vereist. Nieuwsbriefgegevens worden bewaard tot je je afmeldt.
