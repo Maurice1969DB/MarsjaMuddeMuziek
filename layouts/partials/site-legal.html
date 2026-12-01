@@ -1,6 +1,7 @@
 {{- /* Vaste regel onderaan elke pagina, ook waar het agendablok ontbreekt */ -}}
 <p class="site-legal">
   &copy; {{ now.Format "2006" }} Marsja Mudde Muziek
+  &middot; KvK 54586631
   &middot; <a href="{{ "privacy/" | relLangURL }}">{{ if eq .Lang "nl" }}Privacyverklaring{{ else }}Privacy statement{{ end }}</a>
   &middot; <a href="{{ "contact/" | relLangURL }}">Contact</a>
 </p>

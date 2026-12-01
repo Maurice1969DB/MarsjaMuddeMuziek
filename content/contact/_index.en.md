@@ -17,5 +17,7 @@ The Netherlands
 
 +31 6 18277792
 
+Chamber of Commerce (KvK) number: 54586631
+
 #### E-mail
 [info(at)marsjamudde(point)nl](mailto:info@marsjamudde.nl)
