@@ -223,18 +223,17 @@ icon = "fa-linkedin"
 title = "Linkedin"
 url = "https://nl.linkedin.com/in/marsjamudde"
 
-# YouTube en Facebook: vul het adres in en haal de # weg. De iconen verschijnen
-# dan in de zijbalk en in het blok onderaan elke pagina, en de adressen gaan
-# mee in de gestructureerde gegevens (sameAs) voor zoekmachines.
-# [[params.socialIcons]]
-# icon = "fa-youtube"
-# title = "YouTube"
-# url = "https://www.youtube.com/@..."
-#
-# [[params.socialIcons]]
-# icon = "fa-facebook"
-# title = "Facebook"
-# url = "https://www.facebook.com/..."
+# De iconen verschijnen in de zijbalk en in het blok onderaan elke pagina, en de
+# adressen gaan mee in de gestructureerde gegevens (sameAs) voor zoekmachines.
+[[params.socialIcons]]
+icon = "fa-youtube"
+title = "YouTube"
+url = "https://www.youtube.com/@marsjamudde"
+
+[[params.socialIcons]]
+icon = "fa-facebook"
+title = "Facebook"
+url = "https://www.facebook.com/MarsjaMuddeMuziek"
 
 [taxonomies]
 category = "categories"
