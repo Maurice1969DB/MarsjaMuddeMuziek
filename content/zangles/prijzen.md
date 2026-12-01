@@ -4,6 +4,7 @@ menu:
     main:
         parent: zangles
         weight: 2
+description: "Prijzen en voorwaarden voor zangles bij Marsja Mudde in Den Bosch: introductieles, losse lessen en lespakketten met korting."
 ---
 ### Prijzen en voorwaarden Zanglessen bij Marsja Mudde Muziek vanaf oktober 2026
 

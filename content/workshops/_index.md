@@ -1,5 +1,8 @@
 ---
 title: Workshops
+# adres van de vorige website, nog in zoekresultaten te vinden
+aliases:
+    - /combinatieworkshop_zang_en_tekenen/
 description: "Workshops middeleeuwse en renaissance muziek voor zangers, koren, scholen en bedrijven."
 ---
 ### Workshops
@@ -27,7 +30,7 @@ Op aanvraag, boekbaar vanaf 2 personen.
 
 #### Online workshops:
 Deze studiedagen zijn live via Zoom en volgen een ander format dan de bijeenkomsten in Engelen: kortere sessies, Engelstalig, met een klein aantal actieve deelnemers en daarnaast plaatsen voor toehoorders.
-- Hildegard Studiedagen Online via de International Chant Academy: reeksen in Track A (van handschrift naar stem) en Track B (interpretatie). De najaarsreeks 2026 is afgerond; een nieuwe reeks is nog niet gepland.
+- Hildegard Studiedagen Online via de International Chant Academy: reeksen in Track A (van handschrift naar stem) en Track B (interpretatie). De najaarsreeks 2026 is afgerond; een nieuwe reeks is nog niet gepland. Belangstelling? Zet je op de [wachtlijst](/workshops/hildegard-online/#wachtlijst).
 
 #### Workshops voor bedrijven, koren, verenigingen, etcetera:
 Informeert u vrijblijvend naar de prijzen en voorwaarden van onderstaande workshop of een workshop op maat.

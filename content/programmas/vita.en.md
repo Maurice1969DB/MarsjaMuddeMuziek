@@ -5,6 +5,8 @@ menu:
     main:
         parent: programmas
         weight: 3
+description: "Vita Hildegardis Bingensis: a concert programme in seven scenes on the life of Hildegard von Bingen, with ensemble Anime Beatitudinis Cantando. Available for booking."
+images: ["/programmas/images/Die Seherin.jpeg"]
 ---
 ### Vita Hildegardis Bingensis
 

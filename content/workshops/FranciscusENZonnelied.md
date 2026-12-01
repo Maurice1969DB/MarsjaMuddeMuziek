@@ -5,6 +5,7 @@ menu:
         parent: workshops
         weight: 30
 date: 2025-09-20
+description: "Workshop over Franciscus en zijn Zonnelied: liederen uit Italiaanse middeleeuwse en renaissancehandschriften zingen."
 ---
 ### Workshop Franciscus en zijn jubilerende Zonnelied: 
 Liederen over Sint Franciscus en zijn precies 800 jaar oude Zonnelied uit Italiaanse Middeleeuwse en Renaissance Muziek Handschriften

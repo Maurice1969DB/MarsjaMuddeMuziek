@@ -4,6 +4,7 @@ menu:
     main:
         parent: zangles
         weight: 4
+description: "Marsja Mudde's method for singing early music: the text as starting point, style-specific technique and the tradition of her teachers."
 ---
 ### Methodology in early music
 

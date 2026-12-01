@@ -4,6 +4,7 @@ menu:
     main:
         parent: zangles
         weight: 6
+description: "Singing lessons with Marsja Mudde by appointment: at her home in Den Bosch, at your home, at another location or online."
 ---
 
 ### Making lesson appointments

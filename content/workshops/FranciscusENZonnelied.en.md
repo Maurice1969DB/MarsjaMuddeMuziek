@@ -5,6 +5,7 @@ menu:
         parent: workshops
         weight: 30
 date: 2025-09-20
+description: "Workshop on Francis and his Canticle of the Sun: singing songs from Italian medieval and renaissance manuscripts."
 ---
 ### Francis and his Cantico del Sole: 
 Songs about Saint Francis and his exacly 800 year old Cantico del Sole from Italian manuscripts from the medieval and renaissance periods

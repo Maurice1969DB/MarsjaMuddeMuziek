@@ -4,6 +4,8 @@ menu:
     main:
         parent: ensembles
         weight: 1
+description: "Cantus Modalis: early music ensemble of singers who specialised in medieval and renaissance music at master's level."
+images: ["/ensembles/images/logoCM.jpeg"]
 ---
 
 ### Cantus Modalis 

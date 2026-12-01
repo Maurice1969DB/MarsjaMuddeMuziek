@@ -4,6 +4,7 @@ menu:
     main:
         parent: workshops
         weight: 70
+description: "Workshops op maat over middeleeuwse en renaissancemuziek voor koren, scholen, musea en bedrijven."
 ---
 ### Workshops op maat
 Marsja Mudde Muziek verzorgt workshops op maat voor allerlei gelegenheden en doelgroepen. 

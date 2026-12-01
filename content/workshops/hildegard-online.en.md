@@ -23,7 +23,37 @@ description: Online interactive sessions on the music of Hildegard von Bingen vi
 In collaboration with the [International Chant Academy](https://www.chantacademy.com/hildegard-study-days) in the USA, Marsja teaches online interactive sessions on the music of Hildegard von Bingen.
 
 #### Next series
-The autumn series from 14 October to 18 November 2026 has finished. There is demand for a new series, but none has been scheduled yet. If you are interested, let Marsja know through the [contact form](/en/contact/). If a new series is planned, it will be announced on this page and in the [newsletter](/en/newsletter).
+The autumn series from 14 October to 18 November 2026 has finished. There is demand for a new series, but none has been scheduled yet. If you are interested, join the [waiting list](#waiting-list) below. If a new series is planned, you will be the first to hear; it will also be announced on this page and in the [newsletter](/en/newsletter).
+
+#### Join the waiting list {#waiting-list}
+Leave your details and you will be the first to hear when a new online series is planned. It also shows Marsja how much interest there is, and for which track.
+
+<form class="contact-form" action="https://formspree.io/f/mgooarzj" method="POST">
+  <input type="hidden" name="_subject" value="Waiting list new online Hildegard series">
+  <div class="form-group">
+    <label for="wl-naam">Name *</label>
+    <input type="text" id="wl-naam" name="name" autocomplete="name" required aria-required="true" aria-describedby="wl-naam-error">
+    <span class="error-message" id="wl-naam-error" role="alert"></span>
+  </div>
+  <div class="form-group">
+    <label for="wl-email">E-mail address *</label>
+    <input type="email" id="wl-email" name="email" autocomplete="email" required aria-required="true" aria-describedby="wl-email-error">
+    <span class="error-message" id="wl-email-error" role="alert"></span>
+  </div>
+  <div class="form-group">
+    <label for="wl-track">Interested in</label>
+    <select id="wl-track" name="track">
+      <option>Not sure yet</option>
+      <option>Track A – notation</option>
+      <option>Track B – interpretation</option>
+      <option>Both tracks</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label class="checkbox-label"><input type="checkbox" name="newsletter" value="yes, please subscribe"> Also subscribe me to the newsletter</label>
+  </div>
+  <button type="submit" class="form-submit">Join the waiting list</button>
+</form>
 
 #### The format
 We work intensively with three of Hildegard's chants, each one more challenging than the previous, and approach each chant from two complementary directions. Every chant is studied twice: first in an A-session, then in a B-session. The skills acquired in one pair of sessions become the foundation for the next. You can follow one track, one complete chant (A+B), or the complete series.

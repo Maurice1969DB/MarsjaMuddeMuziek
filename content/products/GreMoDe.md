@@ -4,6 +4,8 @@ menu:
     main:
         parent: products
         weight: 30
+description: "Cd en boek van het project Gregoriaans en Moderne Devotie van stichting Key2Singing, met Marsja Mudde."
+images: ["/products/images/BoekGreMoDe.jpeg"]
 ---
 ### Boek en cd Gregoriaans en liederen uit de Moderne Devotie door ensemble Trigon
 De stichting Key2Singing heeft als afsluiting van het project Gregoriaans en Moderne Devotie- Schatgraven in ons cultureel erfgoed een cd en boek uitgegeven. 

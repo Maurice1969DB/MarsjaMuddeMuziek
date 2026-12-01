@@ -4,6 +4,7 @@ menu:
     main:
         parent: zangles
         weight: 6
+description: "Zanglessen bij Marsja Mudde op afspraak: bij haar thuis in Den Bosch, bij u thuis, op een andere locatie of online."
 ---
 ### Maken van lesafspraken
 Lessen kunnen op afspraak plaatsvinden bij mij thuis in Den Bosch, of tegen meerprijs bij u thuis, op een andere locatie of online. 

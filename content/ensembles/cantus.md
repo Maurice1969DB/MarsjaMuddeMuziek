@@ -4,6 +4,8 @@ menu:
     main:
         parent: ensembles
         weight: 1
+description: "Cantus Modalis: oudemuziekensemble van zangers die zich op masterniveau specialiseerden in middeleeuwse en renaissancemuziek."
+images: ["/ensembles/images/logoCM.jpeg"]
 ---
 Cantus Modalis wordt gevormd door zangers die zijn opgeleid aan het Fontys Conservatorium, in de toenmalige Schola Cantorum Brabantiae, en / of in het Centrum Cantus Modalis, waar zij zich op masterniveau specialiseerden in uitvoering en interpretatie van middeleeuwse en renaissance muziek. Het ensemble onderscheidt zich doordat er altijd wordt gezongen uit facsimile van de originele manuscripten, of reconstructies daarvan. De gebruikte boeken hebben dus losstaande partijen voor iedere stem, zoals in de periode waarin de muziek gecomponeerd werd gebruikelijk was, en niet de hedendaagse partituur layout. Dit beïnvloedt de manier van zingen positief, weet Dr. Rebecca Stewart, artistiek leider. Het ensemble geeft vaak concerten met adembenemend mooie programma's in Nederland, Duitsland en in andere landen (o.a. Zuid-Korea, Tsjechië, Italië).
 

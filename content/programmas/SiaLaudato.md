@@ -5,6 +5,8 @@ menu:
     main:
         parent: programmas
         weight: 1
+description: "Sia laudato, San Francesco: concertprogramma met liederen over Franciscus van Assisi en zijn Zonnelied uit middeleeuwse Italiaanse handschriften."
+images: ["/programmas/images/SiaMiniatuur.jpeg"]
 ---
 ### Sia laudato, San Francesco
 

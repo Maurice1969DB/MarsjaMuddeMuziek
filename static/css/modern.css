@@ -1328,3 +1328,84 @@ a.cta-button:focus {
   line-height: inherit !important;
   margin: 0 !important;
 }
+
+/* ============================================
+   Blok onderaan elke pagina: agenda, nieuwsbrief, sociale kanalen
+   (layouts/partials/site-cta.html)
+   ============================================ */
+.site-cta {
+  clear: both;
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: var(--color-bg-warm);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .site-cta {
+    grid-template-columns: 3fr 2fr;
+  }
+  .site-cta__social {
+    grid-column: 1 / -1;
+  }
+}
+
+.content .site-cta .site-cta__title {
+  font-size: 1.15rem;
+  margin: 0 0 0.75rem;
+  color: var(--color-primary-dark);
+}
+
+.site-cta__events {
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.site-cta__events li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-cta__date {
+  min-width: 7.5rem;
+  font-weight: 600;
+  color: var(--color-accent-dark);
+}
+
+a.site-cta__tickets {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--border-radius);
+  text-decoration: none;
+}
+
+.site-cta__more,
+.site-cta__social {
+  margin: 0;
+}
+
+.site-cta__social a {
+  font-size: 1.5rem;
+  margin-right: 0.75rem;
+}
+
+.content .site-cta p::first-letter,
+.content .site-cta p:first-child::first-letter {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  color: inherit !important;
+  background: none !important;
+  float: none !important;
+  line-height: inherit !important;
+  margin: 0 !important;
+}

@@ -4,6 +4,7 @@ menu:
     main:
         parent: zangles
         weight: 4
+description: "De methodiek van Marsja Mudde voor het zingen van oude muziek: tekst als uitgangspunt, stijlspecifieke techniek en de traditie van haar docenten."
 ---
 ### Methodiek in de oude muziek
 

@@ -4,6 +4,8 @@ menu:
     main:
         parent: products
         weight: 30
+description: "CD and book from the project Gregorian Chant and Modern Devotion by the Key2Singing foundation, with Marsja Mudde."
+images: ["/products/images/BoekGreMoDe.jpeg"]
 ---
 ### Book and cd Gregorian chant and songs from the Modern Devotion by ensemble Trigon
 The Key2Singing foundation has released a CD and book to conclude the Gregorian Chant and Modern Devotion - Treasure Digging in Our Cultural Heritage project.

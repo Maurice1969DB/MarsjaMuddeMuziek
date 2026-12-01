@@ -5,6 +5,8 @@ menu:
     main:
         parent: programmas
         weight: 2
+description: "Civitas: muziekproject van Marsja Mudde over de hemelse en aardse stad Jeruzalem in middeleeuwse muziek."
+images: ["/programmas/images/Hierusalem_Celestis.jpeg"]
 ---
 ### Civitas
 

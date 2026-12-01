@@ -1,0 +1,58 @@
+{{- /*
+  Blok onderaan elke pagina: de eerstvolgende concerten en workshops, een
+  aanmelding voor de nieuwsbrief en de sociale kanalen.
+
+  Agenda: dezelfde selectie als de evenementenpagina (layouts/_default/calendar.html),
+  gefilterd op de datum van de build; de dagelijkse build houdt het actueel.
+  Zet `tickets: "https://..."` in de front matter van een evenement voor een
+  ticketknop.
+*/ -}}
+{{- $nl := eq .Lang "nl" -}}
+{{- if and (ne .Kind "404") (ne .Layout "calendar") -}}
+{{- $all := union (where .Site.RegularPages "Type" "events") (where .Site.RegularPages "Type" "workshops") -}}
+{{- $today := time (now.Format "2006-01-02") -}}
+{{- $upcoming := slice -}}
+{{- range $all -}}
+  {{- $end := .Date -}}
+  {{- with .Params.endDate }}{{ $end = time . }}{{ end -}}
+  {{- if and (not .Date.IsZero) (ge $end $today) }}{{ $upcoming = $upcoming | append . }}{{ end -}}
+{{- end -}}
+{{- $months := split "jan|feb|mrt|apr|mei|jun|jul|aug|sep|okt|nov|dec" "|" -}}
+<aside class="site-cta" aria-label="{{ if $nl }}Agenda en nieuwsbrief{{ else }}Calendar and newsletter{{ end }}">
+  <section class="site-cta__agenda">
+    <h2 class="site-cta__title">{{ if $nl }}Eerstvolgende concerten en workshops{{ else }}Upcoming concerts and workshops{{ end }}</h2>
+    {{- with $upcoming }}
+    <ul class="site-cta__events">
+      {{- range first 3 (sort . "Date" "asc") }}
+      <li>
+        <span class="site-cta__date">{{ .Date.Format "2" }} {{ if $nl }}{{ index $months (sub (int (.Date.Format "1")) 1) }}{{ else }}{{ .Date.Format "Jan" }}{{ end }} {{ .Date.Format "2006" }}</span>
+        <a href="{{ with .Params.linkTo }}{{ . }}{{ else }}{{ .RelPermalink }}{{ end }}">{{ .Title }}</a>
+        {{- with .Params.tickets }}
+        <a class="site-cta__tickets" href="{{ . }}" target="_blank" rel="noopener">{{ if $nl }}Tickets{{ else }}Tickets{{ end }}</a>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+    {{- else }}
+    <p>{{ if $nl }}Er staan op dit moment geen nieuwe data gepland. De nieuwsbrief meldt het zodra er iets bekend is.{{ else }}No new dates have been scheduled at the moment. The newsletter will tell you as soon as there are.{{ end }}</p>
+    {{- end }}
+    <p class="site-cta__more"><a href="{{ "events/" | relLangURL }}">{{ if $nl }}Volledige agenda{{ else }}Full calendar{{ end }} &rarr;</a></p>
+  </section>
+
+  {{- if not (strings.Contains .RelPermalink "/newsletter") }}
+  <section class="site-cta__newsletter">
+    <h2 class="site-cta__title">{{ if $nl }}Nieuwsbrief{{ else }}Newsletter{{ end }}</h2>
+    <p>{{ if $nl }}Concertdata, nieuwe workshops en studiedagen, achtergronden over oude muziek en luistertips, rechtstreeks in je mailbox.{{ else }}Concert dates, new workshops and study days, background on early music and listening tips, straight to your inbox.{{ end }}</p>
+    <a class="cta-button" href="{{ "newsletter/" | relLangURL }}">{{ if $nl }}Aanmelden voor de nieuwsbrief{{ else }}Subscribe to the newsletter{{ end }}</a>
+  </section>
+  {{- end }}
+
+  {{- with .Site.Params.socialIcons }}
+  <p class="site-cta__social">
+    {{- range . }}
+    <a href="{{ .url }}" rel="me noopener" target="_blank" aria-label="{{ .title }}" title="{{ .title }}"><i class="fab {{ .icon }}" aria-hidden="true"></i></a>
+    {{- end }}
+  </p>
+  {{- end }}
+</aside>
+{{- end -}}

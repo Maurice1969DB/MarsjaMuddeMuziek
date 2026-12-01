@@ -4,6 +4,8 @@ menu:
     main:
         parent: products
         weight: 20
+description: "CD Missa Paschalis by Heinrich Isaac, recorded by early music ensemble Cantus Modalis in Ostönnen."
+images: ["/products/images/CD.jpeg"]
 ---
 ### Missa Paschalis ‘ad organum’, a CD from Cantus Modalis
 In September 2012 the early music ensemble Cantus Modalis made a most special recording in Ostönnen (Westphalia). In addition to a praeambulum by Adam Ileborgh van Stendhal and music for Easter by Guillaume Dufay, Josquin des Prez and Fridolin Sicher, the pièce de résistance was the six-voice Missa Paschalis by Heinrich Isaac (ca. 1450–1517). In this so-called ‘alternatim’ mass, Isaac’s polyphonic setting of sections of the Gregorian ordinary chants from the Graduale Pataviense for the Easter season is heard antiphonally with organ intabulations of the adjacent phrases by Hans Buchner (1483–1538).

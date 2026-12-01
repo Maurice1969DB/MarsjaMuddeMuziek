@@ -4,6 +4,7 @@ menu:
      main:
          parent: workshops
          weight: 70
+description: "Tailor-made workshops on medieval and renaissance music for choirs, schools, museums and companies."
 ---
 ### Tailor-made workshops
 Marsja Mudde Muziek provides customized workshops for all kinds of occasions and target groups.

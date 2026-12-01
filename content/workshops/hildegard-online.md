@@ -23,7 +23,37 @@ description: Online interactieve sessies over de muziek van Hildegard von Bingen
 In samenwerking met de [International Chant Academy](https://www.chantacademy.com/hildegard-study-days) in de USA verzorgt Marsja online interactieve sessies over de muziek van Hildegard von Bingen.
 
 #### Volgende reeks
-De najaarsreeks van 14 oktober tot en met 18 november 2026 is afgerond. Er is vraag naar een nieuwe reeks, maar die is nog niet gepland. Heb je belangstelling, laat het Marsja dan weten via het [contactformulier](/contact/). Komt er een nieuwe reeks, dan wordt die op deze pagina en in de [nieuwsbrief](/newsletter) aangekondigd.
+De najaarsreeks van 14 oktober tot en met 18 november 2026 is afgerond. Er is vraag naar een nieuwe reeks, maar die is nog niet gepland. Heb je belangstelling, zet je dan op de [wachtlijst](#wachtlijst) hieronder. Komt er een nieuwe reeks, dan hoor je dat als eerste; daarnaast wordt die op deze pagina en in de [nieuwsbrief](/newsletter) aangekondigd.
+
+#### Zet je op de wachtlijst {#wachtlijst}
+Laat je gegevens achter, dan hoor je als eerste wanneer er een nieuwe online reeks komt. Zo ziet Marsja ook hoeveel belangstelling er is en voor welke track.
+
+<form class="contact-form" action="https://formspree.io/f/mgooarzj" method="POST">
+  <input type="hidden" name="_subject" value="Wachtlijst nieuwe online Hildegard-reeks">
+  <div class="form-group">
+    <label for="wl-naam">Naam *</label>
+    <input type="text" id="wl-naam" name="naam" autocomplete="name" required aria-required="true" aria-describedby="wl-naam-error">
+    <span class="error-message" id="wl-naam-error" role="alert"></span>
+  </div>
+  <div class="form-group">
+    <label for="wl-email">E-mailadres *</label>
+    <input type="email" id="wl-email" name="email" autocomplete="email" required aria-required="true" aria-describedby="wl-email-error">
+    <span class="error-message" id="wl-email-error" role="alert"></span>
+  </div>
+  <div class="form-group">
+    <label for="wl-track">Belangstelling voor</label>
+    <select id="wl-track" name="track">
+      <option>Weet ik nog niet</option>
+      <option>Track A – notatie</option>
+      <option>Track B – interpretatie</option>
+      <option>Beide tracks</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label class="checkbox-label"><input type="checkbox" name="nieuwsbrief" value="ja, graag aanmelden"> Meld me ook aan voor de nieuwsbrief</label>
+  </div>
+  <button type="submit" class="form-submit">Zet me op de wachtlijst</button>
+</form>
 
 #### De opzet
 We werken intensief aan drie gezangen van Hildegard, elk gezang een stap uitdagender dan het vorige, en benaderen elk gezang vanuit twee elkaar aanvullende richtingen. Elk gezang wordt twee keer bestudeerd: eerst in een A-sessie, daarna in een B-sessie. De vaardigheden uit het ene paar sessies vormen de basis voor het volgende. Je kunt één track volgen, één gezang volledig (A+B), of de hele reeks.

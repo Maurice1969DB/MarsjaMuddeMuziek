@@ -5,6 +5,7 @@ menu:
          parent: workshops
          weight: 50
 date: 2025-07-15
+description: "Workshop On the way to Santiago: singing medieval pilgrim songs from Spanish music manuscripts."
 ---
 ### On the way to Santiago da Compostella:
 Medieval Pilgrim Songs from mainly Spanish Music Manuscripts

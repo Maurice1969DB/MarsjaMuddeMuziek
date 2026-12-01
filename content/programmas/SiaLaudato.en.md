@@ -4,6 +4,8 @@ menu:
     main:
         parent: programmas
         weight: 1
+description: "Sia laudato, San Francesco: a concert programme with songs about Francis of Assisi and his Canticle of the Sun from medieval Italian manuscripts."
+images: ["/programmas/images/SiaMiniatuur.jpeg"]
 ---
 ### Sia laudato, San Francesco
 

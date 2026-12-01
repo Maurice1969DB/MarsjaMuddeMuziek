@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml"{{ with .Site.LanguageCode }} xml:lang="{{ . }}" lang="{{ . }}"{{ end }}>
-{{- $pageTitle := .Title -}}
+{{- /* seoTitle in de front matter overschrijft de titel in <title> en de deelkaart,
+       zonder het zichtbare paginalabel te veranderen */ -}}
+{{- $pageTitle := .Params.seoTitle | default .Title -}}
 {{- if eq .Kind "404" -}}
   {{- if eq .Lang "nl" -}}
     {{- $pageTitle = "Pagina niet gevonden" -}}
@@ -9,10 +11,15 @@
   {{- end -}}
 {{- end -}}
 <head>
+  {{- /* Taalvarianten: de pagina zelf, haar vertalingen en x-default (Nederlands) */}}
   {{ if .IsTranslated }}
+    <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
     {{ range .Translations }}
       <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" title="{{ .Language.LanguageName }}">
     {{ end }}
+    {{ range .AllTranslations }}{{ if eq .Language.Lang "nl" }}
+      <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+    {{ end }}{{ end }}
   {{ end }}
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,7 +41,23 @@
     <title>{{ $pageTitle }} &middot; {{ .Site.Title }}</title>
   {{- end }}
 
-  <meta name="description" content="{{ if .IsHome }}{{ $.Site.Params.description }}{{ else }}{{ with .Description }}{{ . }}{{ else }}{{ $.Site.Params.description }}{{ end }}{{ end }}" />
+  {{- /* Omschrijving: die van de pagina zelf, anders de omschrijving van de site in
+         de taal van de pagina (languages.<taal>.params.description in config.toml) */}}
+  {{- $description := .Description | default $.Site.Params.description -}}
+  {{- /* Deelafbeelding: eerste item van `images` in de front matter (een pad op de
+         site, bv. /about/images/foto.jpeg, of een bestand naast de pagina),
+         anders de standaardafbeelding */}}
+  {{- $shareImage := "images/default.jpeg" | absURL -}}
+  {{- with .Params.images -}}
+    {{- $first := index . 0 -}}
+    {{- with $.Resources.GetMatch $first -}}
+      {{- $shareImage = .Permalink -}}
+    {{- else -}}
+      {{- $shareImage = $first | absURL | replaceRE " " "%20" -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $ogLocales := dict "nl" "nl_NL" "en" "en_GB" -}}
+  <meta name="description" content="{{ $description }}" />
 
   <!-- Canonical URL -->
   <link rel="canonical" href="{{ .Permalink }}">
@@ -54,16 +77,19 @@
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle }} - {{ .Site.Title }}{{ end }}">
-  <meta property="og:description" content="{{ if .IsHome }}{{ $.Site.Params.description }}{{ else }}{{ with .Description }}{{ . }}{{ else }}{{ $.Site.Params.description }}{{ end }}{{ end }}">
-  <meta property="og:image" content="{{ `images/default.jpeg` | absURL }}">
-  <meta property="og:locale" content="{{ .Lang }}">
+  <meta property="og:description" content="{{ $description }}">
+  <meta property="og:image" content="{{ $shareImage }}">
+  <meta property="og:locale" content="{{ index $ogLocales .Lang | default .Lang }}">
+  {{- range .Translations }}
+  <meta property="og:locale:alternate" content="{{ index $ogLocales .Lang | default .Lang }}">
+  {{- end }}
   <meta property="og:site_name" content="{{ .Site.Title }}">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle }} - {{ .Site.Title }}{{ end }}">
-  <meta name="twitter:description" content="{{ if .IsHome }}{{ $.Site.Params.description }}{{ else }}{{ with .Description }}{{ . }}{{ else }}{{ $.Site.Params.description }}{{ end }}{{ end }}">
-  <meta name="twitter:image" content="{{ `images/default.jpeg` | absURL }}">
+  <meta name="twitter:description" content="{{ $description }}">
+  <meta name="twitter:image" content="{{ $shareImage }}">
 
   <link type="text/css" rel="stylesheet" href="{{ `css/print.css` | relURL }}" media="print">
   <link type="text/css" rel="stylesheet" href="{{ `css/poole.css` | relURL }}">
@@ -105,6 +131,7 @@
     {{ partial "header.html" . }}
     {{ partial "breadcrumbs.html" . }}
     {{ block "main" . -}}{{- end }}
+    {{ partial "site-cta.html" . }}
   </main>
 
   {{ partial "footer.html" . }}

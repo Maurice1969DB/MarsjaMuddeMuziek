@@ -4,6 +4,7 @@ menu:
     main:
         parent: workshops
         weight: 10
+description: "General information and conditions for the themed workshops of Marsja Mudde Muziek."
 ---
 ### General information theme workshops for enthusiasts, advanced and (pre-) professionals
 Below you will find the general information and conditions for the themed workshops. The conditions for workshops for schools and companies are incorporated in the offer.

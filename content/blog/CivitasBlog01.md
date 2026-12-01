@@ -1,5 +1,6 @@
 ---
 title: Civitas blog 01
+description: "Civitas blog 01: Marsja Mudde krijgt een uitnodiging voor een residentie bij OBRAS in Portugal."
 ---
 ### Uitnodiging ontvangen!
 Brievenbusgeklepper. Een zachte plof. Post! Een brief uit Portugal...

@@ -14,4 +14,49 @@
   </p>
   {{ end }}
 </div>
+
+{{- /*
+  Adressen van de vorige (PHP-)website, zoals index.php?lan=en&page=zangles,
+  staan nog in zoekresultaten. GitHub Pages kan geen serverredirects (301) geven,
+  dus sturen we bezoekers hier door naar de nieuwe pagina. Herkenbare woorden in
+  `page` bepalen de bestemming; anders gaat het naar de homepage in de juiste
+  taal. Losse oude paden zonder query krijgen een alias in de front matter van
+  de nieuwe pagina (zie content/workshops/_index.md).
+*/ -}}
+<script>
+(function () {
+  var path = window.location.pathname.toLowerCase();
+  if (!/\.php$/.test(path)) return;
+  var params = new URLSearchParams(window.location.search);
+  var lang = (params.get('lan') || params.get('lang') || '').toLowerCase();
+  var page = (params.get('page') || params.get('p') || '').toLowerCase();
+  var targets = [
+    [/hildegard.*online|online.*hildegard/, '/workshops/hildegard-online/'],
+    [/studiedag|study/, '/workshops/studiedag/'],
+    [/hildegard/, '/workshops/hildegard/'],
+    [/workshop|cursus|course|tekenen/, '/workshops/'],
+    [/prijs|prijzen|tarie|price|fee/, '/zangles/prijzen/'],
+    [/method/, '/zangles/methodiek/'],
+    [/zang|les|lesson|teach|praktijk|practice/, '/zangles/'],
+    [/agenda|concert|event|kalender|calendar/, '/events/'],
+    [/cv|curriculum|bio|over|about/, '/about/'],
+    [/ensemble|anime|cantus/, '/ensembles/'],
+    [/program/, '/programmas/'],
+    [/cd|boek|book|product|winkel|shop/, '/products/'],
+    [/fragment|audio|video|luister|listen|media/, '/fragmenten/'],
+    [/referen|testimon|recensie|review/, '/referenties/'],
+    [/blog/, '/blog/'],
+    [/nieuwsbrief|newsletter/, '/newsletter/'],
+    [/contact/, '/contact/']
+  ];
+  var target = '/';
+  if (page) {
+    for (var i = 0; i < targets.length; i++) {
+      if (targets[i][0].test(page)) { target = targets[i][1]; break; }
+    }
+  }
+  if (lang === 'en' || lang === 'eng') target = '/en' + target;
+  window.location.replace(target);
+})();
+</script>
 {{- end }}

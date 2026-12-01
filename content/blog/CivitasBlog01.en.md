@@ -1,5 +1,6 @@
 ---
 title: Civitas blog 01
+description: "Civitas blog 01: Marsja Mudde is invited for a residency at OBRAS in Portugal."
 ---
 ### Invitation received!
 Letterbox clatter. A soft thud. Mail! A letter from Portugal...

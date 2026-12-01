@@ -187,6 +187,11 @@ weight = 2
         url = "/en/newsletter"
 
 
+    # Engelse omschrijving voor de homepage en voor pagina's zonder eigen
+    # `description`; zonder deze regel kregen Engelse pagina's de Nederlandse tekst
+    [languages.en.params]
+    description = "Marsja Mudde - singer and teacher specialising in early music, Hildegard von Bingen, medieval music and Gregorian chant. Workshops, singing lessons and concerts in 's-Hertogenbosch (Den Bosch), the Netherlands."
+
      [languages.en.params.translations]
         date = "Date"
         event = "Event"
@@ -194,7 +199,7 @@ weight = 2
 [params]
 title = "Marsja Mudde Muziek"
 author = "Marsja Mudde"
-description = "Marsja Mudde - zangeres en docent gespecialiseerd in oude muziek, Hildegard von Bingen, middeleeuwse muziek en gregoriaans. Workshops, zangles en concerten."
+description = "Marsja Mudde - zangeres en zangdocent in Den Bosch, gespecialiseerd in oude muziek, Hildegard von Bingen, middeleeuwse muziek en gregoriaans. Klassieke zangles, workshops en concerten."
 customCss = ["css/modern.css"]
 # gravatar = "soho@example.com"
 images = ["images/default.jpeg"]
@@ -217,6 +222,19 @@ mainSections = ["news"]
 icon = "fa-linkedin"
 title = "Linkedin"
 url = "https://nl.linkedin.com/in/marsjamudde"
+
+# YouTube en Facebook: vul het adres in en haal de # weg. De iconen verschijnen
+# dan in de zijbalk en in het blok onderaan elke pagina, en de adressen gaan
+# mee in de gestructureerde gegevens (sameAs) voor zoekmachines.
+# [[params.socialIcons]]
+# icon = "fa-youtube"
+# title = "YouTube"
+# url = "https://www.youtube.com/@..."
+#
+# [[params.socialIcons]]
+# icon = "fa-facebook"
+# title = "Facebook"
+# url = "https://www.facebook.com/..."
 
 [taxonomies]
 category = "categories"

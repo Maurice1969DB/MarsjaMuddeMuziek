@@ -5,6 +5,7 @@ menu:
         parent: workshops
         weight: 65
 date: 2024-02-20
+description: "Mastering Modal Methods and Manners for Modal Music: a medium-advanced to advanced course by Center Cantus Modalis."
 ---
 ### Mastering Modal Methods and Manners for Modal Music: 
 A medium-advanced to advanced course by Center Cantus Modalis.

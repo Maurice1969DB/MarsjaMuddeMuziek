@@ -5,6 +5,7 @@ menu:
     main:
         parent: workshops
         weight: 10
+description: "Algemene informatie en voorwaarden voor de themaworkshops van Marsja Mudde Muziek."
 ---
 ### Algemene informatie themaworkshops voor liefhebbers, gevorderden en (pre-)professionals
 Onderstaand vindt u de algemene informatie en voorwaarden voor de themaworkshops. De voorwaarden voor workshops voor scholen en bedrijven worden in de offerte verwerkt.

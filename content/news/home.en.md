@@ -14,15 +14,15 @@ Experience also helps to become better at teaching. Getting better at listening 
 
 Performing music can also be described as letting the audience experience what the repertoire does to the musician and to them. And in the contact with the audience and with the content and experience intended by the text author and the composer, it is in that contact that Marsja experiences the greatest professional joy!
 
+#### Watch and listen: O quam mirabilis est
+What does Marsja sound like? Below she sings <em>O quam mirabilis est</em> by Hildegard von Bingen. You will find more videos and recordings under [Fragments](/en/fragmenten/).
 
-
-
-
-
-
-
-
-
-
-
-
+<div style="clear: both; padding-top: 0.5rem; margin-bottom: 1.5rem;">
+<div style="position:relative; aspect-ratio:16/9; width:100%;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Gd2Y7PQ3O-U"
+          title="Hildegard von Bingen – O quam mirabilis est | Marsja Mudde"
+          style="position:absolute; inset:0; width:100%; height:100%; border:0;"
+          allow="encrypted-media; picture-in-picture; web-share"
+          allowfullscreen loading="lazy"></iframe>
+</div>
+</div>

@@ -4,6 +4,7 @@ menu:
     main:
         parent: zangles
         weight: 2
+description: "Prices and conditions for singing lessons with Marsja Mudde in Den Bosch: introductory lesson, single lessons and discounted lesson packages."
 ---
 ### Prices and conditions Singing lessons at Marsja Mudde Music from October 2026
 

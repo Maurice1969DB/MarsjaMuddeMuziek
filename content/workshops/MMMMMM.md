@@ -5,6 +5,7 @@ menu:
         parent: workshops
         weight: 65
 date: 2024-02-20
+description: "Mastering Modal Methods and Manners for Modal Music: cursus voor gevorderden van Center Cantus Modalis, in het Engels."
 ---
 ### Mastering Modal Methods and Manners for Modal Music: 
 A medium-advanced to advanced course by Center Cantus Modalis. Language of instruction: English.

@@ -5,6 +5,7 @@ menu:
          parent: workshops
          weight: 40
 date: 2025-12-01
+description: "Workshop A Medieval Christmas: singing medieval Christmas songs from the Low Countries with Marsja Mudde."
 ---
 ### A Medieval Christmas:
 Medieval Christmas carols from the Netherlands

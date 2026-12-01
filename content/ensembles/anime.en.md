@@ -4,6 +4,8 @@ menu:
     main:
         parent: ensembles
         weight: 2
+description: "Anime Beatitudinis Cantando: vocal ensemble for medieval music with Agnieszka Chabowska, Cora Schmeiser and Marsja Mudde."
+images: ["/ensembles/images/Anime.jpeg"]
 ---
 ### Anime Beatitudinis Cantando
 

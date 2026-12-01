@@ -4,6 +4,8 @@ menu:
     main:
         parent: products
         weight: 10
+description: "Zicht op Hildegard: toegankelijke inleiding op leven, visioenen, geneeskunst en muziek van Hildegard von Bingen, met een bijdrage van Marsja Mudde."
+images: ["/products/images/BoekHildegard.jpeg"]
 ---
 ### Boek "Zicht op Hildegard; leven, visioenen, geneeskunst, muziek"
 Hildegard van Bingen was een sterke vrouw met veelzijdige talenten, blijkt uit het eind 2020 verschenen Zicht op Hildegard. Dit boek is een toegankelijke inleiding op het leven en werk van deze twaalfde-eeuwse benedictines, waarna je beslist op bedevaart wilt naar haar klooster in het Duitse Eibingen. In Zicht op Hildegard laten negen specialisten hun licht schijnen op een deelgebied van haar leven en werk. Bij elkaar levert dat een veelzijdig en indringend portret op.

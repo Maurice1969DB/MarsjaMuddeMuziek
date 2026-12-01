@@ -5,6 +5,7 @@ menu:
         parent: workshops
         weight: 40
 date: 2025-12-01
+description: "Workshop Een Middeleeuwse Kerst: middeleeuwse kerstliederen uit de Nederlanden zingen met Marsja Mudde."
 ---
 ### Een Middeleeuwse Kerst: 
 Middeleeuwse Kerstliederen uit de Nederlanden

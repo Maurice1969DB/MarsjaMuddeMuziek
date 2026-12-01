@@ -5,6 +5,7 @@ menu:
         parent: workshops
         weight: 50
 date: 2025-07-15
+description: "Workshop Op weg naar Santiago: middeleeuwse pelgrimsliederen uit Spaanse muziekhandschriften zingen."
 ---
 ### Op weg naar Santiago da Compostella: 
 Middeleeuwse Pelgrimsliederen uit voornamelijk Spaanse Muziek Handschriften
