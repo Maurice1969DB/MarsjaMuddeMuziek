@@ -10,6 +10,9 @@
     {{- $pageTitle = "Page not found" -}}
   {{- end -}}
 {{- end -}}
+{{- /* De homepage toont in Google, het tabblad en deelkaarten de seoTitle uit
+       content/_index(.en).md, anders alleen de sitenaam */ -}}
+{{- $homeTitle := .Params.seoTitle | default .Site.Title -}}
 <head>
   {{- /* Taalvarianten: de pagina zelf, haar vertalingen en x-default (Nederlands) */}}
   {{ if .IsTranslated }}
@@ -36,7 +39,7 @@
   {{ hugo.Generator }}
 
   {{ if .IsHome -}}
-    <title>{{ .Site.Title }}</title>
+    <title>{{ $homeTitle }}</title>
   {{- else -}}
     <title>{{ $pageTitle }} &middot; {{ .Site.Title }}</title>
   {{- end }}
@@ -80,7 +83,7 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle }} - {{ .Site.Title }}{{ end }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ $homeTitle }}{{ else }}{{ $pageTitle }} - {{ .Site.Title }}{{ end }}">
   <meta property="og:description" content="{{ $description }}">
   <meta property="og:image" content="{{ $shareImage }}">
   <meta property="og:locale" content="{{ index $ogLocales .Lang | default .Lang }}">
@@ -91,7 +94,7 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $pageTitle }} - {{ .Site.Title }}{{ end }}">
+  <meta name="twitter:title" content="{{ if .IsHome }}{{ $homeTitle }}{{ else }}{{ $pageTitle }} - {{ .Site.Title }}{{ end }}">
   <meta name="twitter:description" content="{{ $description }}">
   <meta name="twitter:image" content="{{ $shareImage }}">
 
