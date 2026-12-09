@@ -38,5 +38,13 @@
     {{ else }}
     <p class="no-events">{{ if eq .Lang "nl" }}Er zijn momenteel geen geplande evenementen.{{ else }}There are currently no scheduled events.{{ end }}</p>
     {{ end }}
+
+    <p class="past-concerts__more">
+      {{- if eq .Lang "nl" -}}
+      <a href="{{ "afgelopen-concerten/" | relLangURL }}">Bekijk de afgelopen concerten &rarr;</a>
+      {{- else -}}
+      <a href="{{ "past-concerts/" | relLangURL }}">See past concerts &rarr;</a>
+      {{- end -}}
+    </p>
 </div>
 {{ end }}

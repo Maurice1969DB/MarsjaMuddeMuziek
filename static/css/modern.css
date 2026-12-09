@@ -973,6 +973,15 @@ a.event-card:hover .event-card__arrow {
   background: linear-gradient(135deg, #2a7f62 0%, #3aa87e 100%);
 }
 
+/* Afgelopen concerten: jaartal boven elke groep kaarten */
+.calendar .past-concerts__year {
+  margin: 2rem 0 1rem !important;
+}
+
+.past-concerts__more {
+  margin-top: 1rem;
+}
+
 /* No events message */
 .no-events {
   background-color: var(--color-bg);

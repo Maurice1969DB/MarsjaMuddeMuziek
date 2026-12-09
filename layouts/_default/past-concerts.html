@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{- /* Afgelopen concerten: evenementen met een fysieke locatie waarvan de
+       (eind)datum voorbij is, per jaar, nieuwste eerst. De lijst vult zich
+       vanzelf: een concert verschijnt hier de dag nadat het uit de agenda
+       verdwijnt (de site wordt elke nacht opnieuw gebouwd). Online
+       studiedagen en cursussen horen hier niet bij. */ -}}
+{{- $today := time (now.Format "2006-01-02") -}}
+{{- $past := slice -}}
+{{- range where .Site.RegularPages "Type" "events" -}}
+  {{- $end := .Date -}}
+  {{- with .Params.endDate }}{{ $end = time . }}{{ end -}}
+  {{- if and .Params.location (not .Params.online) (lt $end $today) -}}
+    {{- $past = $past | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $months := split (cond (eq .Lang "nl") "jan|feb|mrt|apr|mei|jun|jul|aug|sep|okt|nov|dec" "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec") "|" -}}
+
+<div class="post">
+  {{ .Content }}
+</div>
+
+<div class="calendar">
+{{- range (sort $past "Date" "desc").GroupByDate "2006" }}
+  <h2 class="past-concerts__year">{{ .Key }}</h2>
+  <div class="events-grid">
+    {{- range .Pages }}
+    <a href="{{ with .Params.linkTo }}{{ . }}{{ else }}{{ .RelPermalink }}{{ end }}" class="event-card event-card--concert">
+      <div class="event-card__date">
+        <span class="event-card__day">{{ .Date.Format "02" }}</span>
+        <span class="event-card__month">{{ index $months (sub (int (.Date.Format "1")) 1) }}</span>
+        <span class="event-card__year">{{ .Date.Format "2006" }}</span>
+      </div>
+      <div class="event-card__content">
+        <span class="event-card__type">{{ with .Params.ensemble }}{{ . }}{{ else }}Marsja Mudde{{ end }}</span>
+        <h3 class="event-card__title">{{ .Title }}</h3>
+        <p class="event-card__description">{{ .Params.location }}{{ with .Params.address }}, {{ . }}{{ end }}</p>
+      </div>
+      <div class="event-card__arrow">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </div>
+    </a>
+    {{- end }}
+  </div>
+{{- end }}
+</div>
+
+<p class="past-concerts__more">
+  {{- if eq .Lang "nl" -}}
+  <a href="{{ "events/" | relLangURL }}">Bekijk de agenda met komende concerten en workshops &rarr;</a>
+  {{- else -}}
+  <a href="{{ "events/" | relLangURL }}">See the calendar of upcoming concerts and workshops &rarr;</a>
+  {{- end -}}
+</p>
+{{ end }}
