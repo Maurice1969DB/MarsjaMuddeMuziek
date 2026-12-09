@@ -9,6 +9,10 @@ enableEmoji = true
 buildFuture = true
 # gearchiveerde pagina's krijgen de extensie .backup; niet meepubliceren
 ignoreFiles = ["\\.backup$"]
+# De site gebruikt geen tags, categorieën of series. Hugo maakte daar toch lege
+# overzichtspagina's van (/tags/, /categories/, ...) die in de sitemap stonden
+# en die Google als 'dunne inhoud' niet indexeert.
+disableKinds = ["taxonomy", "term"]
 [pagination]
 pagerSize = 5
 ignoreErrors = ["error-remote-getjson"]
@@ -30,73 +34,73 @@ weight = 2
         name = "Over Marsja Mudde"
         identifier = "about"
         weight = 20
-        url = "/about"
+        url = "/about/"
 
         [[languages.nl.menu.main]]
         name = "Programma's"
         identifier = "programmas"
         weight = 30
-        url = "/programmas"        
+        url = "/programmas/"        
 
         [[languages.nl.menu.main]]
         name="Ensembles"
         identifier="ensembles"
         weight = 40
-        url = "/ensembles"
+        url = "/ensembles/"
 
         [[languages.nl.menu.main]]
         name="Zangles praktijk"
         identifier="zangles"
         weight = 50
-        url = "/zangles"
+        url = "/zangles/"
 
         [[languages.nl.menu.main]]
         name="Workshops"
         identifier="workshops"
         weight = 60
-        url = "/workshops"
+        url = "/workshops/"
 
         [[languages.nl.menu.main]]
         name = "Evenementen overzicht"
         identifier = "events"
         weight = 15
-        url = "/events"
+        url = "/events/"
 
         [[languages.nl.menu.main]]
         name = "Oude muziek blog"
         identifier = "blog"
         weight = 80
-        url = "/blog"
+        url = "/blog/"
 
         [[languages.nl.menu.main]]
         name="Fragmenten"
         identifier="fragmenten"
         weight = 90
-        url = "/fragmenten"
+        url = "/fragmenten/"
 
         [[languages.nl.menu.main]]
         name="CD's & Boeken"
         identifier="products"
         weight = 100
-        url = "/products"
+        url = "/products/"
 
         [[languages.nl.menu.main]]
         name = "Referenties"
         identifier = "referenties"
         weight = 105
-        url = "/referenties"
+        url = "/referenties/"
 
         [[languages.nl.menu.main]]
         name = "Contact"
         identifier = "contact"
         weight = 120
-        url = "/contact"
+        url = "/contact/"
 
          [[languages.nl.menu.main]]
         name = "Nieuwsbrief"
         identifier = "newsletter"
         weight = 110
-        url = "/newsletter"
+        url = "/newsletter/"
 
     [languages.nl.params.translations]
         date = "Datum"
@@ -136,13 +140,13 @@ weight = 2
         name="Teaching practice"
         identifier="zangles"
         weight = 50
-        url = "/en/zangles"
+        url = "/en/zangles/"
 
         [[languages.en.menu.main]]
         name="Workshops"
         identifier="workshops"
         weight = 60
-        url = "/en/workshops"
+        url = "/en/workshops/"
 
         [[languages.en.menu.main]]
         name = "Events calendar"
@@ -172,19 +176,19 @@ weight = 2
         name = "Testimonials"
         identifier = "referenties"
         weight = 105
-        url = "/en/referenties"
+        url = "/en/referenties/"
 
         [[languages.en.menu.main]]
         name = "Contact"
         identifier = "contact"
         weight = 120
-        url = "/en/contact"
+        url = "/en/contact/"
 
         [[languages.en.menu.main]]
         name = "Newsletter"
         identifier = "newsletter"
         weight = 110
-        url = "/en/newsletter"
+        url = "/en/newsletter/"
 
 
     # Engelse omschrijving voor de homepage en voor pagina's zonder eigen

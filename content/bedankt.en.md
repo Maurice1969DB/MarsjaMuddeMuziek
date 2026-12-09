@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Thank you for your registration
 ---
 ### Thank you for your registration!

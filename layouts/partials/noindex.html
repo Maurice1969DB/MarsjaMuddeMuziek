@@ -1,0 +1,25 @@
+{{- /*
+  Geeft true terug als een pagina buiten Google moet blijven. De uitkomst geldt
+  op twee plekken: baseof.html zet dan <meta name="robots" content="noindex">,
+  en sitemap.xml laat de pagina weg. Redenen:
+
+  - `noindex: true` in de front matter (of via cascade, zoals in content/news/);
+  - een agendaregel met `linkTo`: de agenda linkt naar die doelpagina, de eigen
+    pagina is alleen een regeltje tekst waar niets naartoe wijst;
+  - een evenement waarvan de (eind)datum voorbij is: de agenda toont het niet
+    meer, dus er linkt niets meer naartoe. De site wordt dagelijks opnieuw
+    gebouwd, zodat dit vanzelf meeschuift.
+*/ -}}
+{{- $noindex := false -}}
+{{- if .Params.noindex -}}
+  {{- $noindex = true -}}
+{{- else if and .IsPage .Params.linkTo -}}
+  {{- $noindex = true -}}
+{{- else if and .IsPage (eq .Type "events") -}}
+  {{- $end := .Date -}}
+  {{- with .Params.endDate }}{{ $end = time . }}{{ end -}}
+  {{- if lt $end (time (now.Format "2006-01-02")) -}}
+    {{- $noindex = true -}}
+  {{- end -}}
+{{- end -}}
+{{- return $noindex -}}

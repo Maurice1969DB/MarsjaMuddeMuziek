@@ -6,6 +6,8 @@ heading: "Klassieke zangles in Den Bosch"
 description: "Klassieke zangles in Den Bosch ('s-Hertogenbosch): stemvorming voor koorzangers, gregoriaans leren zingen en oude muziek. Individueel of in een groep, voor beginners en gevorderden."
 keywords: ["zangles Den Bosch", "klassieke zangles", "zangles 's-Hertogenbosch", "stemvorming koorzangers", "gregoriaans leren zingen", "zangdocent Den Bosch", "oude muziek zingen", "Hildegard von Bingen"]
 images: ["/about/images/MarsjaBigSmile.jpeg"]
+aliases:
+    - /zangles/lesagenda/
 ---
 ### Zanglessen voor individuele leerlingen en groepen
 Al sinds jaren geef ik met plezier zanglessen (techniek en interpretatie) aan individuele leerlingen en aan groepen. De inhoud van de lessen wordt afgestemd op de vraag van de leerling. De een komt met vooral technische vragen, de ander met vragen rond uitspraak of tempi, een derde vraagt zich af hoe je in een ensemble met elkaar moet samenzingen. Soms is er ook geen vraag, alleen de behoefte aan lekker samen zingen. Er is heel veel mogelijke leerstof, en iedere vraag is het waard om te stellen. Dus kom eens langs voor een introductieles, dan bekijken we samen hoe we jouw lestraject vorm gaan geven richting antwoorden en een nieuwe ervaring!

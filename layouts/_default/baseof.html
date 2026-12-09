@@ -59,6 +59,10 @@
   {{- $ogLocales := dict "nl" "nl_NL" "en" "en_GB" -}}
   <meta name="description" content="{{ $description }}" />
 
+  {{- /* Pagina's die buiten Google blijven; wanneer dat zo is, staat in
+         partials/noindex.html. Dezelfde regel houdt ze uit de sitemap. */}}
+  {{ if partial "noindex.html" . }}<meta name="robots" content="noindex, follow">{{ end }}
+
   <!-- Canonical URL -->
   <link rel="canonical" href="{{ .Permalink }}">
 

@@ -8,6 +8,7 @@ menu:
         weight: 25
 date: 2025-06-22
 aliases:
+    - /en/workshops/studiedag2/
     - /en/events/13jul2026-summerschool/
 ---
 ### Monthly Study-day Hildegard von Bingen: 

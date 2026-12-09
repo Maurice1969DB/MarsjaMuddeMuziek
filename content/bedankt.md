@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Bedankt voor je aanmelding
 ---
 ### Bedankt voor je aanmelding!

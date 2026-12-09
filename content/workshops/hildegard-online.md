@@ -23,7 +23,7 @@ description: Online interactieve sessies over de muziek van Hildegard von Bingen
 In samenwerking met de [International Chant Academy](https://www.chantacademy.com/hildegard-study-days) in de USA verzorgt Marsja online interactieve sessies over de muziek van Hildegard von Bingen.
 
 #### Volgende reeks
-De najaarsreeks van 14 oktober tot en met 18 november 2026 is afgerond. Er is vraag naar een nieuwe reeks, maar die is nog niet gepland. Heb je belangstelling, zet je dan op de [wachtlijst](#wachtlijst) hieronder. Komt er een nieuwe reeks, dan hoor je dat als eerste; daarnaast wordt die op deze pagina en in de [nieuwsbrief](/newsletter) aangekondigd.
+De najaarsreeks van 14 oktober tot en met 18 november 2026 is afgerond. Er is vraag naar een nieuwe reeks, maar die is nog niet gepland. Heb je belangstelling, zet je dan op de [wachtlijst](#wachtlijst) hieronder. Komt er een nieuwe reeks, dan hoor je dat als eerste; daarnaast wordt die op deze pagina en in de [nieuwsbrief](/newsletter/) aangekondigd.
 
 #### Zet je op de wachtlijst {#wachtlijst}
 Laat je gegevens achter, dan hoor je als eerste wanneer er een nieuwe online reeks komt. Zo ziet Marsja ook hoeveel belangstelling er is en voor welke track.
